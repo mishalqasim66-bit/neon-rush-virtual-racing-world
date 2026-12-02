@@ -1,0 +1,6 @@
+{
+  "name": "NEON RUSH — Social Racing World",
+  "description": "A lightweight 2.5D futuristic social racing prototype featuring customizable avatars, a 5-slot simulated lobby, playable circuit racing, and a demo coin cosmetic shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
